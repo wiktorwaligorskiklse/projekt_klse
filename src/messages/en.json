@@ -1,0 +1,7 @@
+{
+  "Home": {
+    "title": "Welcome",
+    "description": "This is an internationalized Next.js application.",
+    "switchLanguage": "Switch to Polish"
+  }
+}
