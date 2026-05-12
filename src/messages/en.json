@@ -1,7 +1,12 @@
 {
   "Home": {
     "title": "Welcome",
-    "description": "This is an internationalized Next.js application.",
-    "switchLanguage": "Switch to Polish"
+    "description": "This is an internationalized Next.js application."
+  },
+  "language": {
+    "description": "Select your language",
+    "english": "English",
+    "polish": "Polish",
+    "german": "German"
   }
 }

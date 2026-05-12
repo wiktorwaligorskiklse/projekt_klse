@@ -1,7 +1,12 @@
 {
   "Home": {
     "title": "Witamy",
-    "description": "To jest aplikacja Next.js z internacjonalizacją.",
-    "switchLanguage": "Przełącz na angielski"
+    "description": "To jest aplikacja Next.js z internacjonalizacją."
+  },
+  "language": {
+    "description": "Wybierz swój język",
+    "english": "Angielski",
+    "polish": "Polski",
+    "german": "Niemiecki"
   }
 }
